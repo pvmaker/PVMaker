@@ -1,4 +1,4 @@
-# PVMaker — AI Photo and Video Maker
+# PVMaker — AI Video Maker
 
 **Create stunning images and videos with AI.**
 
