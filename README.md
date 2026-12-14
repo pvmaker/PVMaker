@@ -1,29 +1,29 @@
-# PVMaker — AI Image & Video Generator
+# PVMaker — AI Photo and Video Maker
 
-**Turn your ideas into images and videos with AI.**
+**Create stunning images and videos with AI.**
 
-[PVMaker](https://pvmaker.ai) is an all-in-one AI image and video creation platform that brings multiple powerful AI models together in one place.
+[PVMaker](https://pvmaker.ai/) is an all-in-one AI image and video creation platform. Explore powerful AI models to generate images from text, create videos from prompts, and bring photos to life.
 
-## What You Can Create
+## AI Creation Tools
 
-- **Text to Image** — Generate images from text prompts.
-- **Text to Video** — Turn your ideas into AI-generated videos.
-- **Image to Video** — Bring static photos to life.
-- **AI Inspiration** — Explore creative examples and discover new prompts.
+- **[AI Video Maker](https://pvmaker.ai/)** — Create AI-powered videos effortlessly.
+- **Text to Video** — Turn your ideas into engaging videos.
+- **[Photo to Video](https://pvmaker.ai/photo-to-video)** — Bring static images to life with AI.
+- **Text to Image** — Generate creative images from text prompts.
 
 ## Why PVMaker?
 
 - Multiple AI models in one platform.
-- Flexible, credit-based pricing.
 - Simple and intuitive creation experience.
+- Flexible credit-based pricing.
 - Free welcome credits for eligible new users.
-- Built for creators, designers, marketers, and businesses.
+- Designed for creators, designers, marketers, and businesses.
 
-## Explore PVMaker
+## Get Started
 
-- [Official Website](https://pvmaker.ai)
-- [Pricing](https://pvmaker.ai/pricing)
-- [FAQ](https://pvmaker.ai/faq)
+- [AI Video Maker — Official Website](https://pvmaker.ai/)
+- [Pricing & Plans](https://pvmaker.ai/pricing)
+- [Frequently Asked Questions](https://pvmaker.ai/faq)
 
 ---
 
